@@ -26,3 +26,7 @@ Fields include:
 1. Download the `.pbix` file from this repository.
 2. Open it in Power BI Desktop.
 3. Use the report page tabs, slicers, and visuals to compare countries and regions.
+
+## Project post
+
+[Mini-Project 3: Global Country Development & Economic Performance Analysis](https://lnkd.in/p/eJu7V49W)
